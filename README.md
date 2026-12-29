@@ -1,6 +1,6 @@
 # Aymen Boutchicha
 
-# Contact me : [LinkedIn](https://www.linkedin.com/in/boutchichaaymen/)
+Contact me : [LinkedIn](https://www.linkedin.com/in/boutchichaaymen/)
 
 **[CompTIA Security+ certified](https://cp.certmetrics.com/comptia/en/public/verify/credential/d0fc8e8624ba443490f1216bb1fac99a) · Seeking an entry-level SOC analyst role**
 
