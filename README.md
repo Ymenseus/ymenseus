@@ -1,5 +1,7 @@
 # Aymen Boutchicha
 
+# Contact me : [LinkedIn](https://www.linkedin.com/in/boutchichaaymen/)
+
 **[CompTIA Security+ certified](https://cp.certmetrics.com/comptia/en/public/verify/credential/d0fc8e8624ba443490f1216bb1fac99a) · Seeking an entry-level SOC analyst role**
 
 I investigate Windows activity in a home lab. I use Wazuh and Sysmon to trace alerts back to the processes that triggered them, then document what the evidence supports and what still needs checking.
